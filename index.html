@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sudoku</title>
+<meta name="description" content="Privacy Policy for the Sudoku app. It collects no data and works fully offline.">
+<link rel="icon" href="assets/sudoku-icon.png">
+<style>
+  /* Paper & Ink palette, the same tokens as the app. */
+  :root {
+    --bg: #F6F1E7;
+    --sheet: #FFFCF5;
+    --variant: #ECE5D6;
+    --text: #1F1B16;
+    --muted: #5F574B;
+    --line: #E2DACB;
+    --accent: #2B4C7E;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14120E;
+      --sheet: #1E1B16;
+      --variant: #2A261F;
+      --text: #F1EADC;
+      --muted: #B3A996;
+      --line: #2A261F;
+      --accent: #A9C2EE;
+    }
+  }
+  html, body { margin: 0; background: var(--bg); }
+  body {
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { opacity: 0.7; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+  .hero { background: var(--variant); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  .hero .wrap { padding-top: 56px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 28px; }
+  .brand { display: flex; align-items: center; gap: 16px; font-size: 20px; font-weight: 600; }
+  .icon { width: 64px; height: 64px; border-radius: 16px; border: 1px solid var(--line); }
+  h1 { margin: 0; font-size: clamp(38px, 7vw, 56px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; }
+  .date { margin: 10px 0 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .sheet {
+    margin-top: -48px; margin-bottom: 28px; background: var(--sheet); border: 1px solid var(--line);
+    border-radius: 24px; padding: clamp(24px, 5vw, 56px); display: flex; flex-direction: column; gap: 40px;
+  }
+  .lead { margin: 0; font-size: 19px; line-height: 1.55; }
+  .short { background: var(--variant); border-radius: 16px; padding: 18px 22px; display: flex; flex-direction: column; gap: 4px; }
+  .short span:first-child { font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  .short span:last-child { font-size: 17px; font-weight: 600; }
+  section { display: flex; flex-direction: column; gap: 12px; }
+  h2 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  p { margin: 0; font-size: 16.5px; }
+  code { font-size: 0.85em; background: var(--variant); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+  .contact { border-top: 1px solid var(--line); padding-top: 32px; }
+  footer { padding-bottom: 64px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <div class="brand"><img class="icon" src="assets/sudoku-icon.png" alt="Sudoku app icon">Sudoku</div>
+    <div>
+      <h1 class="serif">Privacy Policy</h1>
+      <p class="date mono">Effective 2026.12.01</p>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="sheet">
+    <div style="display: flex; flex-direction: column; gap: 18px;">
+      <p class="lead">This Privacy Policy explains how the <strong>Sudoku</strong> app for Android
+        (package <code class="mono">io.github.mariamikv.sudoku</code>) and iOS (the &ldquo;App&rdquo;)
+        handles your information.</p>
+      <div class="short">
+        <span class="mono">In short</span>
+        <span>The App collects no data. It works fully offline and keeps your progress only on your device.</span>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="mono">What we collect</h2>
+      <p>Nothing. The App has no accounts, ads, analytics, crash reporting or third-party services.
+        It does not request internet access and makes no network connections of its own.</p>
+    </section>
+
+    <section>
+      <h2 class="mono">What stays on your device</h2>
+      <p>Your current game and your theme choice are saved in the App&rsquo;s private storage, so you
+        can pick up where you left off. This data is never sent to us or anyone else. Deleting the App
+        removes it.</p>
+      <p>If you turn on your phone&rsquo;s own backup (Google backup on Android, iCloud on iPhone),
+        the system may include this small save file in your personal backup, as it does for other
+        apps. That backup is handled by Google or Apple under their policies; we never receive it.</p>
+    </section>
+
+    <section>
+      <h2 class="mono">Permissions</h2>
+      <p>On Android the App asks only for <strong>vibration</strong>, to give a short buzz when you
+        make a mistake. On iPhone it needs no permissions.</p>
+    </section>
+
+    <section>
+      <h2 class="mono">Third parties</h2>
+      <p>Google Play and the App Store may collect information when you download or update the App.
+        That is governed by Google&rsquo;s and Apple&rsquo;s own privacy policies, not this one.
+        Opening this policy from the App hands off to your browser, which follows its own policy.</p>
+    </section>
+
+    <section>
+      <h2 class="mono">Children</h2>
+      <p>The App collects no personal data from anyone, including children, and contains no ads.</p>
+    </section>
+
+    <section>
+      <h2 class="mono">Changes to this policy</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+    </section>
+
+    <section class="contact">
+      <h2 class="mono">Contact</h2>
+      <p>Questions: <a href="mailto:mariamikvant@gmail.com" style="font-weight: 600;">mariamikvant@gmail.com</a></p>
+    </section>
+  </div>
+  <footer>&copy; 2026 Sudoku. This app collects no data and works fully offline.</footer>
+</main>
+</body>
+</html>
